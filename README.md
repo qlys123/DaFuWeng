@@ -34,3 +34,7 @@
 ## 手动安装
 
 打开 **[最新发行页](https://github.com/qlys123/DaFuWeng/releases/latest)**，在 Assets 里下载名称以 `game-` 开头的 ZIP。完整解压后，打开 `大富翁\大富翁.exe`。压缩包内附游戏指南和换模说明。GitHub 自动生成的 Source code 压缩包不含可玩的游戏。
+
+## 许可协议
+
+本项目的原创内容采用 [MIT + NO CLAUDE 许可证（MITNC-1.0）](./LICENSE)。第三方组件和素材仍遵循各自的许可条款。
